@@ -1,4 +1,4 @@
-                                                     **# [NADIA Training](https://nadia-training.com/)**
+                                                     NADIA Training Institute
 
 NADIA Training Institute designs, develops, and facilitates accredited training programs and short courses with professional certifications, covering in-demand competencies across soft skills, professional skills, and technical skills.
 
@@ -9,6 +9,6 @@ Upskill your organization with NADIA training and development programs. Improve 
 9,000+     Satisfied Clients
 210,000+   Professionals Trained
 
-                                             **ACCREDITATION, AFFILIATIONS & PARTNERSHIPS**
+                                            ACCREDITATION, AFFILIATIONS & PARTNERSHIPS
 
 NADIA Training Institute is widely recognized as one of the leading professional training and development companies in the Middle East. Over 40 years of service, we have built thousands of careers and employee skill sets with our government-approved and internationally accredited training. NADIA partners with organizations that represent educational excellence and whose certifications are advantageous for career growth.
